@@ -1,0 +1,3 @@
+# SHA-256 検証対象のモデルアセットは改行変換を行わずバイト一致を保つ
+completion-*.txt -text
+selection.json text eol=lf

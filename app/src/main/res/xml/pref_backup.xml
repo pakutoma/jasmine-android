@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/backup_category_settings_title">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="backup_user_dictionary_preference"
+            android:summary="@string/backup_user_dictionary_summary"
+            android:title="@string/backup_user_dictionary_title" />
+
+        <Preference
+            android:key="pref_backup_export"
+            android:summary="@string/pref_backup_export_summary"
+            android:title="@string/pref_backup_export_title" />
+
+        <Preference
+            android:key="pref_backup_import"
+            android:summary="@string/pref_backup_import_summary"
+            android:title="@string/pref_backup_import_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/user_dictionary_title">
+
+        <Preference
+            android:key="pref_backup_user_dictionary_export"
+            android:summary="@string/pref_backup_user_dictionary_export_summary"
+            android:title="@string/pref_backup_user_dictionary_export_title" />
+
+        <Preference
+            android:key="pref_backup_user_dictionary_import"
+            android:summary="@string/pref_backup_user_dictionary_import_summary"
+            android:title="@string/pref_backup_user_dictionary_import_title" />
+
+        <Preference
+            android:key="pref_backup_user_dictionary_other_import"
+            android:summary="@string/pref_backup_user_dictionary_other_import_summary"
+            android:title="@string/pref_backup_user_dictionary_other_import_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/backup_category_learn_dictionary_title">
+
+        <Preference
+            android:key="pref_backup_learn_dictionary_export"
+            android:summary="@string/pref_backup_learn_dictionary_export_summary"
+            android:title="@string/pref_backup_learn_dictionary_export_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/backup_category_ng_word_title">
+
+        <Preference
+            android:key="pref_backup_ng_word_export"
+            android:summary="@string/pref_backup_ng_word_export_summary"
+            android:title="@string/pref_backup_ng_word_export_title" />
+
+        <Preference
+            android:key="pref_backup_ng_word_import"
+            android:summary="@string/pref_backup_ng_word_import_summary"
+            android:title="@string/pref_backup_ng_word_import_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

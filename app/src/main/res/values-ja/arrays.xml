@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="type_null_input_behavior_entries">
+        <item>@string/type_null_input_behavior_default</item>
+        <item>@string/type_null_input_behavior_direct_commit</item>
+        <item>@string/type_null_input_behavior_composing_text</item>
+    </string-array>
+
+    <string-array name="type_null_input_behavior_values">
+        <item>default</item>
+        <item>direct_commit</item>
+        <item>composing_text</item>
+    </string-array>
+
+    <string-array name="suminagashi_ink_color_mode_entries">
+        <item>@string/suminagashi_ink_color_mode_random</item>
+        <item>@string/suminagashi_ink_color_mode_fixed</item>
+    </string-array>
+
+    <string-array name="suminagashi_ink_color_mode_values">
+        <item>random</item>
+        <item>fixed</item>
+    </string-array>
+
+    <string-array name="candidate_column_entries">
+        <item>@string/candidate_column_one</item>
+        <item>@string/candidate_column_two</item>
+        <item>@string/candidate_column_three</item>
+    </string-array>
+
+    <string-array name="candidate_column_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="candidate_column_entries_landscape">
+        <item>@string/candidate_column_one</item>
+        <item>@string/candidate_column_two</item>
+        <item>@string/candidate_column_three</item>
+    </string-array>
+
+    <string-array name="candidate_column_values_landscape">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="keyboard_theme_mode_entries">
+        <item>@string/theme_default</item>
+        <item>@string/theme_light</item>
+        <item>@string/theme_dark</item>
+    </string-array>
+
+    <string-array name="keyboard_theme_mode_values">
+        <item>default</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="keyboard_color_scheme_entries">
+        <item>@string/theme_color_jasmine</item>
+        <item>@string/theme_color_monochrome</item>
+    </string-array>
+
+    <string-array name="keyboard_color_scheme_values">
+        <item>jasmine</item>
+        <item>monochrome</item>
+    </string-array>
+</resources>

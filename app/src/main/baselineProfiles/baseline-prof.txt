@@ -1,0 +1,10 @@
+# Kana-kanji conversion hot path. These rules are compiled into assets/dexopt/baseline.prof.
+HSPLnet/pakutoma/jasmine/converter/engine/KanaKanjiEngine;->getCandidates(**)**
+HSPLnet/pakutoma/jasmine/converter/graph/GraphBuilder;->constructGraph(**)**
+HSPLnet/pakutoma/jasmine/converter/graph/GraphBuilder;->addOrUpdateNode(**)**
+HSPLnet/pakutoma/jasmine/converter/path_algorithm/FindPath;->backwardAStar(**)**
+HSPLnet/pakutoma/jasmine/converter/path_algorithm/FindPath;->forwardDp(**)**
+HSPLnet/pakutoma/jasmine/converter/mozc/MozcBoundaryChecker;->check(**)**
+HSPLnet/pakutoma/jasmine/converter/ConnectionMatrix$CostTable;->cost(**)**
+HSPLnet/pakutoma/jasmine/dictionary/TokenArray;->forEachDictionaryByYomiTermId(**)**
+HSPLnet/pakutoma/jasmine/Louds/with_term_id/LOUDSWithTermId;->commonPrefixSearchWithNodeIndex(**)**

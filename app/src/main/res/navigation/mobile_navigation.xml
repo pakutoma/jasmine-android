@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_setting">
+
+    <fragment
+        android:id="@+id/navigation_setting"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.SettingHomeFragment"
+        android:label="@string/setting_fragment_title"
+        tools:layout="@layout/fragment_setting_home" />
+
+    <fragment
+        android:id="@+id/displayPreferenceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.DisplayPreferenceFragment"
+        android:label="@string/setting_category_display_title" />
+
+    <fragment
+        android:id="@+id/inputPreferenceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.InputPreferenceFragment"
+        android:label="@string/setting_category_input_title" />
+
+    <fragment
+        android:id="@+id/conversionPreferenceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.ConversionPreferenceFragment"
+        android:label="@string/setting_category_conversion_title" />
+
+    <fragment
+        android:id="@+id/backupPreferenceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.BackupPreferenceFragment"
+        android:label="@string/setting_category_backup_title" />
+
+    <fragment
+        android:id="@+id/advancedPreferenceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.AdvancedPreferenceFragment"
+        android:label="@string/setting_category_advanced_title" />
+
+    <fragment
+        android:id="@+id/aboutPreferenceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.AboutPreferenceFragment"
+        android:label="@string/setting_category_about_title" />
+
+    <fragment
+        android:id="@+id/settingSearchFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.setting.SettingSearchFragment"
+        android:label="@string/setting_search_title"
+        tools:layout="@layout/fragment_setting_search" />
+
+    <fragment
+        android:id="@+id/enableKeyboardFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.enable_keyboard_setting.EnableKeyboardFragment"
+        android:label="fragment_enable_keyboard"
+        tools:layout="@layout/fragment_enable_keyboard" />
+
+    <fragment
+        android:id="@+id/modelDownloadFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.model_download.ModelDownloadFragment"
+        android:label="@string/model_download_title"
+        tools:layout="@layout/fragment_model_download">
+        <argument
+            android:name="isInitialSetup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="enableConversionOnComplete"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/openSourceFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.opensource.OpenSourceFragment"
+        android:label="@string/open_source_fragment_label"
+        tools:layout="@layout/fragment_open_source" />
+
+    <fragment
+        android:id="@+id/navigation_learn_dictionary"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.dictionary_learn.DictionaryLearnFragment"
+        android:label="@string/learn_dictionary_fragment_title" />
+
+    <fragment
+        android:id="@+id/navigation_user_dictionary"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.user_dictionary.UserDictionaryFragment"
+        android:label="@string/user_dictionary_title"
+        tools:layout="@layout/fragment_user_dictionary" />
+
+    <fragment
+        android:id="@+id/romajiMapFragment"
+        android:name="net.pakutoma.jasmine.custom_romaji.ui.RomajiMapFragment"
+        android:label="@string/romaji_conversion_map_fragment_title">
+        <action
+            android:id="@+id/action_romajiMapFragment_to_romajiMapDetailFragment"
+            app:destination="@id/romajiMapDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/romajiMapDetailFragment"
+        android:name="net.pakutoma.jasmine.custom_romaji.ui.RomajiMapDetailFragment"
+        android:label="@string/romaji_map_fragment_title"
+        tools:layout="@layout/fragment_romaji_map_detail">
+        <argument
+            android:name="mapId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ngWordFragment"
+        android:name="net.pakutoma.jasmine.ng_word.ui.NgWordFragment"
+        android:label="@string/ng_word_dictionary_title" />
+
+    <fragment
+        android:id="@+id/externalDictionarySettingsFragment"
+        android:name="net.pakutoma.jasmine.setting_activity.ui.external_dictionary.ExternalDictionarySettingsFragment"
+        android:label="@string/external_dictionary_settings_title" />
+
+    <fragment
+        android:id="@+id/physicalKeyboardShortcutListFragment"
+        android:name="net.pakutoma.jasmine.physical_keyboard.shortcut.ui.PhysicalKeyboardShortcutListFragment"
+        android:label="@string/physical_keyboard_shortcut_list_title">
+        <action
+            android:id="@+id/action_physicalKeyboardShortcutListFragment_to_physicalKeyboardShortcutEditFragment"
+            app:destination="@id/physicalKeyboardShortcutEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/physicalKeyboardShortcutEditFragment"
+        android:name="net.pakutoma.jasmine.physical_keyboard.shortcut.ui.PhysicalKeyboardShortcutEditFragment"
+        android:label="@string/physical_keyboard_shortcut_edit_title">
+        <argument
+            android:name="shortcutId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+</navigation>

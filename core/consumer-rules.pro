@@ -1,0 +1,2 @@
+-keep class net.pakutoma.jasmine.core.** { *; }
+-keep interface net.pakutoma.jasmine.core.** { *; }

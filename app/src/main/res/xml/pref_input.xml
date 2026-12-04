@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/category_flick_input_title">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="toggle_input_enable_preference"
+            android:summary="@string/toggle_input_enable_summary"
+            android:title="@string/toggle_input_enable_title" />
+
+        <SeekBarPreference
+            android:defaultValue="1000"
+            android:dependency="toggle_input_enable_preference"
+            android:key="time_same_pronounce_typing_preference"
+            android:max="1000"
+            android:summary="@string/time_same_pronounce_typing_summary"
+            android:title="@string/time_same_pronounce_typing_title"
+            app:min="1"
+            app:showSeekBarValue="true" />
+
+        <SeekBarPreference
+            android:defaultValue="20"
+            android:key="flick_sensitivity_preference"
+            android:max="200"
+            android:title="@string/flick_sensitivity_title"
+            app:min="1"
+            app:seekBarIncrement="5"
+            app:showSeekBarValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/setting_category_operation_keys_title">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="space_key_preference"
+            android:summary="@string/space_key_summary"
+            android:title="@string/space_key_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/setting_category_display_title">
+
+        <ListPreference
+            android:defaultValue="default"
+            android:dialogTitle="@string/keyboard_theme_mode_title"
+            android:entries="@array/keyboard_theme_mode_entries"
+            android:entryValues="@array/keyboard_theme_mode_values"
+            android:key="keyboard_theme_mode_preference"
+            android:title="@string/keyboard_theme_mode_title"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:defaultValue="jasmine"
+            android:dialogTitle="@string/keyboard_color_scheme_title"
+            android:entries="@array/keyboard_color_scheme_entries"
+            android:entryValues="@array/keyboard_color_scheme_values"
+            android:key="keyboard_color_scheme_preference"
+            android:title="@string/keyboard_color_scheme_title"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="tenkey_keymap_guide"
+            android:summary="@string/tenkey_keymap_guide_summary"
+            android:title="@string/keymap_guide_japanese_title" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="tenkey_keymap_guide_english"
+            android:summary="@string/tenkey_keymap_guide_summary"
+            android:title="@string/keymap_guide_english_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

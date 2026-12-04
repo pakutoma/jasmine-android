@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Jasmine brand dark theme palette derived from launcher icon background (#2D6A4F) -->
+    <color name="jasmine_md_primary">#8ED5B0</color>
+    <color name="jasmine_md_on_primary">#003823</color>
+    <color name="jasmine_md_primary_container">#1B513A</color>
+    <color name="jasmine_md_on_primary_container">#B7E4C7</color>
+
+    <color name="jasmine_md_secondary">#B4CCBD</color>
+    <color name="jasmine_md_on_secondary">#20352A</color>
+    <color name="jasmine_md_secondary_container">#364B40</color>
+    <color name="jasmine_md_on_secondary_container">#D0E8D9</color>
+
+    <color name="jasmine_md_tertiary">#A6CCE0</color>
+    <color name="jasmine_md_on_tertiary">#083544</color>
+    <color name="jasmine_md_tertiary_container">#254B5B</color>
+    <color name="jasmine_md_on_tertiary_container">#C2E8FB</color>
+
+    <color name="jasmine_md_error">#FFB4AB</color>
+    <color name="jasmine_md_on_error">#690005</color>
+    <color name="jasmine_md_error_container">#93000A</color>
+    <color name="jasmine_md_on_error_container">#FFDAD6</color>
+
+    <color name="jasmine_md_surface">#101512</color>
+    <color name="jasmine_md_surface_dim">#101512</color>
+    <color name="jasmine_md_surface_bright">#363B37</color>
+    <color name="jasmine_md_surface_container_lowest">#0B0F0D</color>
+    <color name="jasmine_md_surface_container_low">#181D1A</color>
+    <color name="jasmine_md_surface_container">#1C211E</color>
+    <color name="jasmine_md_surface_container_high">#262C28</color>
+    <color name="jasmine_md_surface_container_highest">#313733</color>
+    <color name="jasmine_md_surface_variant">#414944</color>
+
+    <color name="jasmine_md_on_surface">#DFE4DF</color>
+    <color name="jasmine_md_on_surface_variant">#C0C9C2</color>
+    <color name="jasmine_md_outline">#8A938C</color>
+    <color name="jasmine_md_outline_variant">#414944</color>
+</resources>

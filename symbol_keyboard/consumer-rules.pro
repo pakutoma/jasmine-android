@@ -1,0 +1,2 @@
+-keep class net.pakutoma.jasmine.symbol_keyboard.** { *; }
+-keep interface net.pakutoma.jasmine.symbol_keyboard.** { *; }

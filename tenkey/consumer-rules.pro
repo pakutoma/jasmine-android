@@ -1,0 +1,2 @@
+-keep class net.pakutoma.jasmine.tenkey.** { *; }
+-keep interface net.pakutoma.jasmine.tenkey.** { *; }

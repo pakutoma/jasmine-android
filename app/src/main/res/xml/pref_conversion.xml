@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/setting_category_jasmine_conversion_title">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="jasmine_conversion_enable_preference"
+            android:summary="@string/jasmine_conversion_enable_summary"
+            android:title="@string/jasmine_conversion_enable_title" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="jasmine_prediction_enable_preference"
+            android:summary="@string/jasmine_prediction_enable_summary"
+            android:title="@string/jasmine_prediction_enable_title" />
+
+        <Preference
+            android:key="jasmine_model_status_preference"
+            android:title="@string/jasmine_model_status_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/conversion_preference_title">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="emoji_candidate_enable_preference"
+            android:summary="@string/emoji_candidate_enable_summary"
+            android:title="@string/emoji_candidate_enable_title" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="hentaigana_candidate_enable_preference"
+            android:summary="@string/hentaigana_candidate_enable_summary"
+            android:title="@string/hentaigana_candidate_enable_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

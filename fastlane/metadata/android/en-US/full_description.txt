@@ -1,0 +1,12 @@
+Jasmine is a Japanese keyboard with a fast, accurate conversion engine.
+
+Key Features
+1. Fast, Accurate On-Device "Jasmine Conversion"
+- Powered by "Jasmine Conversion", combining snappy responsiveness with neural-grade conversion accuracy.
+- Avoids running neural network inference while typing, keeping input fast while producing natural, context-aware homophone conversion.
+- Choose a conversion model sized for your device storage (Light ~1GB / Standard ~5GB / Large ~10GB).
+
+2. Privacy-First, Fully Offline Design
+- Keystrokes, conversion processing, and your user dictionary stay completely on your device. Nothing you type is sent to external servers.
+- No ads and no tracking SDKs.
+- Internet access is used only to download optional conversion models during initial setup or from Settings.

@@ -1,0 +1,66 @@
+<resources>
+    <!-- Base application dark theme (Jasmine leaf-green Material 3 palette). -->
+    <style name="Theme.MarkdownKeyboard" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/jasmine_md_primary</item>
+        <item name="colorPrimaryVariant">@color/jasmine_md_primary</item>
+        <item name="colorOnPrimary">@color/jasmine_md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/jasmine_md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/jasmine_md_on_primary_container</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/jasmine_md_secondary</item>
+        <item name="colorSecondaryVariant">@color/jasmine_md_secondary</item>
+        <item name="colorOnSecondary">@color/jasmine_md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/jasmine_md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/jasmine_md_on_secondary_container</item>
+
+        <!-- Tertiary brand color -->
+        <item name="colorTertiary">@color/jasmine_md_tertiary</item>
+        <item name="colorOnTertiary">@color/jasmine_md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/jasmine_md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/jasmine_md_on_tertiary_container</item>
+
+        <!-- Error colors -->
+        <item name="colorError">@color/jasmine_md_error</item>
+        <item name="colorOnError">@color/jasmine_md_on_error</item>
+        <item name="colorErrorContainer">@color/jasmine_md_error_container</item>
+        <item name="colorOnErrorContainer">@color/jasmine_md_on_error_container</item>
+
+        <!-- Surface & background colors -->
+        <item name="android:colorBackground">@color/jasmine_md_surface</item>
+        <item name="colorSurface">@color/jasmine_md_surface</item>
+        <item name="colorSurfaceDim">@color/jasmine_md_surface_dim</item>
+        <item name="colorSurfaceBright">@color/jasmine_md_surface_bright</item>
+        <item name="colorSurfaceContainerLowest">@color/jasmine_md_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/jasmine_md_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/jasmine_md_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/jasmine_md_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/jasmine_md_surface_container_highest</item>
+        <item name="colorSurfaceVariant">@color/jasmine_md_surface_variant</item>
+        <item name="colorOnSurface">@color/jasmine_md_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/jasmine_md_on_surface_variant</item>
+        <item name="colorOutline">@color/jasmine_md_outline</item>
+        <item name="colorOutlineVariant">@color/jasmine_md_outline_variant</item>
+
+        <!-- AppCompat / Preference widget accents -->
+        <item name="colorAccent">@color/jasmine_md_primary</item>
+        <item name="colorControlActivated">@color/jasmine_md_primary</item>
+        <item name="android:statusBarColor">@color/jasmine_md_surface_container</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:splitMotionEvents">false</item>
+    </style>
+
+    <style name="Theme.MarkdownKeyboard.ManualSeed" parent="Theme.AppCompat.DayNight">
+        <item name="colorPrimary">@color/jasmine_md_primary</item>
+        <item name="colorPrimaryVariant">@color/jasmine_md_primary</item>
+        <item name="colorOnPrimary">@color/jasmine_md_on_primary</item>
+        <item name="colorSecondary">@color/jasmine_md_secondary</item>
+        <item name="colorSecondaryVariant">@color/jasmine_md_secondary</item>
+        <item name="colorOnSecondary">@color/jasmine_md_on_secondary</item>
+        <item name="android:statusBarColor">@color/jasmine_md_surface_container</item>
+        <item name="android:splitMotionEvents">false</item>
+    </style>
+
+    <style name="Theme.App.ImeDialog" parent="Theme.MaterialComponents.DayNight.Dialog.Alert" />
+</resources>
